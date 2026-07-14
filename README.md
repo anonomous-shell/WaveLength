@@ -12,7 +12,7 @@ said once in a quiz.
   auth (email/password with confirmation emails).
 - **Official YouTube Data API v3** — search, playback (via the standard
   IFrame Player), and the regional trending chart.
-- **Groq** (`openai/gpt-oss-120b` by default) — generates the "For You"
+- **Groq** (`llama-3.1-8b-instant` by default) — generates the "For You"
   playlist from each person's taste profile.
 - **AudD.io** — Shazam-style recognition (no public/licensed Shazam API
   exists for third parties, so this is the legitimate substitute).
